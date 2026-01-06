@@ -1,0 +1,26 @@
+{
+  "name": "bookmyshow-telegram-watcher",
+  "version": "1.0.0",
+  "description": "BookMyShow ticket watcher with Telegram notifications",
+  "main": "watcher.js",
+  "scripts": {
+    "start": "node watcher.js",
+    "dev": "node watcher.js"
+  },
+  "keywords": [
+    "bookmyshow",
+    "telegram",
+    "watcher",
+    "tickets"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "groq-sdk": "^0.37.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "playwright": "^1.40.0"
+  }
+ 
+
+}
